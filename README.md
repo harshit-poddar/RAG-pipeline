@@ -6,15 +6,9 @@ Built per the locked design in [task.md](task.md): RAG substrate + agentic layer
 
 ## Quickstart
 
-### 0. Secrets
-Copy `.env.example` → `.env` and set a **valid** gateway key:
+### 0. Configuration
 
-```
-api_endpoint="https://genailab.tcs.in/"
-api_key="sk-..."
-```
-
-> ⚠️ The previously shared key was revoked (gateway returns `token_not_found_in_db`). Rotate/obtain a fresh key before the demo. `.env` is git-ignored — never commit it.
+Copy `.env.example` to `.env` and set your LLM gateway endpoint and API key (any OpenAI-compatible endpoint). `.env` is git-ignored; never commit secrets.
 
 ### Option A — docker-compose (demo laptop)
 ```
